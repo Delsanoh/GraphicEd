@@ -1,0 +1,42 @@
+# Qt сборка
+*.pro.user
+*.pro.user.*
+Makefile
+Makefile.*
+*.o
+*.exe
+*.dll
+*.a
+*.so
+*.dylib
+debug/
+release/
+build/
+build-*/
+moc_*.cpp
+moc_*.h
+ui_*.h
+qrc_*.cpp
+*_plugin_import.cpp
+
+# Временные файлы
+*.swp
+*.swo
+*~
+*.bak
+*.log
+*.tmp
+
+# IDE
+.idea/
+.vscode/
+*.code-workspace
+*.kdev4
+
+# Windows
+Thumbs.db
+desktop.ini
+
+# Тесты
+VectorEditorTests
+VectorEditorTests.exe

@@ -1,0 +1,12 @@
+release/main.o
+release/Shape.o
+release/Shapes.o
+release/Scene.o
+release/MainWindow.o
+release/CanvasWidget.o
+release/ShapeProperties.o
+release/FileManager.o
+release/moc_Scene.o
+release/moc_MainWindow.o
+release/moc_CanvasWidget.o
+release/moc_ShapeProperties.o

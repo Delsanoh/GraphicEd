@@ -1,0 +1,11 @@
+debug/scene.o
+debug/shape.o
+debug/shapes.o
+debug/canvaswidget.o
+debug/shapeproperties.o
+debug/filemanager.o
+debug/main.o
+debug/mainwindow.o
+debug/moc_scene.o
+debug/moc_canvaswidget.o
+debug/moc_shapeproperties.o
